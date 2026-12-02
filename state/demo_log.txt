@@ -5251,3 +5251,15 @@
 [2026-11-27 16:59 NY] MES refused: feed 180 min behind
 [2026-11-27 16:59 NY] MNQ refused: feed 180 min behind
 [2026-11-27 16:59 NY] MES refused: feed 180 min behind
+[2026-12-02 07:29 NY] OPEN [main] MNQ long 24 @ 27,290.75  stop 27,278.25  target 27,300.75  rr 0.80  risk $600  [full_efficiency|follow_through|deep_pd]
+[2026-12-02 07:29 NY] OPEN [wide] MES long 81 @ 7,401.75  stop 7,399.75  target 7,398.25  rr 1.78  risk $810  [complex_pullback|full_efficiency|engulf|follow_through|real_gap]
+[2026-12-02 07:29 NY] OPEN [topstep] MNQ long 8 @ 27,290.75  stop 27,278.25  target 27,300.75  rr 0.80  risk $200  [full_efficiency|follow_through|deep_pd]
+[2026-12-02 07:30 NY] CLOSE main MNQ win at 27,300.75  +0.74R  $+444  equity $85,885
+[2026-12-02 07:30 NY] CLOSE wide MES win at 7,398.25  -1.98R  $-1,600  equity $110,971
+[2026-12-02 07:30 NY] CLOSE topstep MNQ win at 27,300.75  +0.74R  $+148  equity $50,228
+[2026-12-02 07:30 NY] [main] MNQ same setup as the last trade, not re-entering
+[2026-12-02 07:30 NY] OPEN [wide] MNQ long 32 @ 27,290.75  stop 27,278.25  target 27,318.25  rr 2.20  risk $800  [full_efficiency|follow_through|deep_pd]
+[2026-12-02 07:30 NY] [topstep] MNQ same setup as the last trade, not re-entering
+[2026-12-02 07:35 NY] CLOSE wide MNQ win at 27,318.25  +2.14R  $+1,712  equity $112,683
+[2026-12-02 07:35 NY] OPEN [wide] MES long 163 @ 7,402.50  stop 7,401.50  target 7,404.75  rr 2.20  risk $815  [complex_pullback|full_efficiency|engulf|follow_through|real_gap]
+[2026-12-02 07:36 NY] CLOSE wide MES win at 7,404.75  +1.80R  $+1,467  equity $114,150
