@@ -5294,3 +5294,6 @@
 [2026-12-02 09:43 NY] [main] MNQ same setup as the last trade, not re-entering
 [2026-12-02 09:43 NY] [wide] MNQ same setup as the last trade, not re-entering
 [2026-12-02 09:43 NY] [topstep] MNQ same setup as the last trade, not re-entering
+[2026-12-02 10:29 NY] OPEN [main] MNQ short 37 @ 27,433.25  stop 27,441.75  target 27,426.50  rr 0.80  risk $629  [complex_pullback|engulf|follow_through|deep_pd]
+[2026-12-02 10:29 NY] OPEN [wide] MNQ short 49 @ 27,433.25  stop 27,441.75  target 27,414.50  rr 2.20  risk $833  [complex_pullback|engulf|follow_through|deep_pd]
+[2026-12-02 10:29 NY] OPEN [topstep] MNQ short 11 @ 27,433.25  stop 27,441.75  target 27,426.50  rr 0.80  risk $187  [complex_pullback|engulf|follow_through|deep_pd]
