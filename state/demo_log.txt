@@ -5376,3 +5376,18 @@
 [2026-12-03 15:57 NY] [main] MNQ same setup as the last trade, not re-entering
 [2026-12-03 15:57 NY] [wide] MNQ same setup as the last trade, not re-entering
 [2026-12-03 15:58 NY] [topstep] MNQ same setup as the last trade, not re-entering
+[2026-12-03 16:09 NY] OPEN [main] MES short 42 @ 7,402.50  stop 7,405.50  target 7,400.00  rr 0.80  risk $630  [h1_trend|engulf|follow_through|real_gap|deep_pd|smt]
+[2026-12-03 16:09 NY] OPEN [wide] MNQ short 35 @ 27,601.50  stop 27,614.00  target 27,577.50  rr 1.95  risk $866  [htf_trend|engulf|follow_through|real_gap|deep_pd|smt]
+[2026-12-03 16:09 NY] OPEN [topstep] MES short 13 @ 7,402.50  stop 7,405.50  target 7,400.00  rr 0.80  risk $195  [h1_trend|engulf|follow_through|real_gap|deep_pd|smt]
+[2026-12-03 16:10 NY] CLOSE main MES win at 7,400.00  +0.68R  $+430  equity $87,703
+[2026-12-03 16:10 NY] CLOSE wide MNQ win at 27,577.50  +1.86R  $+1,628  equity $120,981
+[2026-12-03 16:10 NY] CLOSE topstep MES win at 7,400.00  +0.68R  $+133  equity $50,847
+[2026-12-03 16:10 NY] OPEN [main] MES short 42 @ 7,402.50  stop 7,405.50  target 7,400.00  rr 0.80  risk $630  [h1_trend|engulf|follow_through|real_gap|deep_pd|smt]
+[2026-12-03 16:10 NY] [wide] MNQ same setup as the last trade, not re-entering
+[2026-12-03 16:10 NY] OPEN [topstep] MES short 13 @ 7,402.50  stop 7,405.50  target 7,400.00  rr 0.80  risk $195  [h1_trend|engulf|follow_through|real_gap|deep_pd|smt]
+[2026-12-03 16:12 NY] CLOSE main MES loss at 7,405.50  -1.15R  $-724  equity $86,979
+[2026-12-03 16:12 NY] CLOSE topstep MES loss at 7,405.50  -1.15R  $-224  equity $50,623
+[2026-12-03 16:12 NY] OPEN [main] MNQ short 19 @ 27,593.25  stop 27,609.25  target 27,603.75  rr 0.66  risk $610  [htf_trend|engulf|follow_through|real_gap|deep_pd|smt]
+[2026-12-03 16:12 NY] OPEN [topstep] MNQ short 6 @ 27,593.25  stop 27,609.25  target 27,603.75  rr 0.66  risk $193  [htf_trend|engulf|follow_through|real_gap|deep_pd|smt]
+[2026-12-03 16:13 NY] CLOSE main MNQ win at 27,603.75  -0.70R  $-428  equity $86,551
+[2026-12-03 16:13 NY] CLOSE topstep MNQ win at 27,603.75  -0.70R  $-135  equity $50,488
