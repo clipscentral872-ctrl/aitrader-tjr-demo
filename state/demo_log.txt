@@ -5352,3 +5352,12 @@
 [2026-12-03 14:38 NY] OPEN [topstep] MNQ short 3 @ 27,645.75  stop 27,678.50  target 27,619.50  rr 0.80  risk $196  [htf_trend|m15_trend|complex_pullback|engulf|follow_through|real_gap|deep_pd|smt]
 [2026-12-03 14:39 NY] CLOSE wide MES win at 7,407.00  +2.02R  $+1,768  equity $120,932
 [2026-12-03 14:39 NY] [wide] MES same setup as the last trade, not re-entering
+[2026-12-03 14:43 NY] OPEN [wide] MNQ short 27 @ 27,646.25  stop 27,662.25  target 27,668.25  rr 1.37  risk $864  [htf_trend|m15_trend|complex_pullback|engulf|follow_through|real_gap|deep_pd|smt]
+[2026-12-03 14:44 NY] CLOSE wide MNQ win at 27,668.25  -1.42R  $-1,228  equity $119,704
+[2026-12-03 14:44 NY] OPEN [wide] MNQ short 27 @ 27,646.25  stop 27,662.25  target 27,668.25  rr 1.37  risk $864  [htf_trend|m15_trend|complex_pullback|engulf|follow_through|real_gap|deep_pd|smt]
+[2026-12-03 14:45 NY] CLOSE main MNQ win at 27,619.50  +0.78R  $+459  equity $87,499
+[2026-12-03 14:45 NY] CLOSE wide MNQ win at 27,668.25  -1.42R  $-1,228  equity $118,475
+[2026-12-03 14:45 NY] CLOSE topstep MNQ win at 27,619.50  +0.78R  $+153  equity $50,786
+[2026-12-03 14:57 NY] OPEN [main] MNQ short 29 @ 27,603.00  stop 27,613.75  target 27,594.25  rr 0.80  risk $625  [htf_trend|real_gap|deep_pd|smt]
+[2026-12-03 14:57 NY] OPEN [wide] MNQ short 39 @ 27,603.00  stop 27,613.75  target 27,579.25  rr 2.20  risk $840  [htf_trend|real_gap|deep_pd|smt]
+[2026-12-03 14:57 NY] OPEN [topstep] MNQ short 9 @ 27,603.00  stop 27,613.75  target 27,594.25  rr 0.80  risk $194  [htf_trend|real_gap|deep_pd|smt]
