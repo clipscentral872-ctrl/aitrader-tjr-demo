@@ -5399,3 +5399,5 @@
 [2026-12-03 16:42 NY] CLOSE wide MES loss at 7,412.25  -1.20R  $-985  equity $117,890
 [2026-12-04 12:40 NY] OPEN [main] MNQ long 10 @ 27,065.25  stop 27,035.50  target 27,089.00  rr 0.80  risk $595  [full_efficiency|follow_through|real_gap]
 [2026-12-04 12:40 NY] OPEN [topstep] MNQ long 3 @ 27,065.25  stop 27,035.50  target 27,089.00  rr 0.80  risk $178  [full_efficiency|follow_through|real_gap]
+[2026-12-04 12:42 NY] CLOSE main MNQ loss at 27,035.50  -1.03R  $-610  equity $85,941
+[2026-12-04 12:42 NY] CLOSE topstep MNQ loss at 27,035.50  -1.03R  $-183  equity $50,305
