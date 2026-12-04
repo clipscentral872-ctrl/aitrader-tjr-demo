@@ -5407,3 +5407,9 @@
 [2026-12-04 15:43 NY] CLOSE main MNQ win at 27,029.50  +0.54R  $+325  equity $86,266
 [2026-12-04 15:43 NY] CLOSE wide MNQ win at 27,038.50  +1.29R  $+1,085  equity $118,975
 [2026-12-04 15:43 NY] CLOSE topstep MNQ win at 27,029.50  +0.54R  $+104  equity $50,409
+[2026-12-04 16:03 NY] OPEN [main] MNQ long 12 @ 27,006.00  stop 26,981.25  target 27,025.75  rr 0.80  risk $594  [engulf|follow_through|real_gap|deep_pd|smt]
+[2026-12-04 16:03 NY] OPEN [wide] MNQ long 17 @ 27,006.00  stop 26,981.25  target 27,042.00  rr 1.45  risk $842  [engulf|follow_through|real_gap|smt]
+[2026-12-04 16:03 NY] OPEN [topstep] MNQ long 4 @ 27,006.00  stop 26,981.25  target 27,025.75  rr 0.80  risk $198  [engulf|follow_through|real_gap|deep_pd|smt]
+[2026-12-04 16:06 NY] CLOSE main MNQ loss at 26,981.25  -1.03R  $-612  equity $85,654
+[2026-12-04 16:06 NY] CLOSE wide MNQ loss at 26,981.25  -1.03R  $-867  equity $118,108
+[2026-12-04 16:06 NY] CLOSE topstep MNQ loss at 26,981.25  -1.03R  $-204  equity $50,205
