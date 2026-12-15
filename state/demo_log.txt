@@ -6797,3 +6797,6 @@
 [2026-12-15 06:40 NY] CLOSE topstep MNQ loss at 26,385.00  -1.11R  $-210  equity $50,112
 [2026-12-15 06:40 NY] [main] MNQ same setup as the last trade, not re-entering
 [2026-12-15 06:40 NY] [topstep] MNQ same setup as the last trade, not re-entering
+[2026-12-15 07:18 NY] OPEN [main] MNQ short 7 @ 26,390.75  stop 26,431.50  target 26,358.00  rr 0.80  risk $572  [follow_through|deep_pd]
+[2026-12-15 07:18 NY] OPEN [wide] MNQ short 10 @ 26,390.75  stop 26,431.50  target 26,300.75  rr 2.20  risk $817  [pool3+|follow_through]
+[2026-12-15 07:18 NY] OPEN [topstep] MNQ short 2 @ 26,390.75  stop 26,431.50  target 26,358.00  rr 0.80  risk $163  [follow_through|deep_pd]
