@@ -6781,3 +6781,5 @@
 [2026-12-12 07:50 NY] MES refused: feed 832 min behind
 [2026-12-12 07:50 NY] MNQ refused: feed 832 min behind
 [2026-12-12 07:50 NY] MES refused: feed 832 min behind
+[2026-12-15 06:29 NY] OPEN [wide] MNQ short 30 @ 26,367.25  stop 26,381.00  target 26,337.00  rr 2.20  risk $825  [follow_through|real_gap]
+[2026-12-15 06:35 NY] CLOSE wide MNQ loss at 26,381.00  -1.05R  $-870  equity $116,438
