@@ -1,17 +1,6 @@
 {
- "equity": 85371.32,
- "position": {
-  "symbol": "MNQ",
-  "side": "short",
-  "size": 7.0,
-  "entry": 26390.75,
-  "stop": 26431.5,
-  "target": 26358.0,
-  "rr": 0.8,
-  "tags": "follow_through|deep_pd",
-  "reason": "swept high@26469.8 -> bear BOS, eff 0.18, target asia_low+capped | 1m gap inversion",
-  "opened_at": "2026-12-15 11:08:00+00:00"
- },
+ "equity": 86167.82,
+ "position": null,
  "trades": [
   {
    "symbol": "MES",
@@ -4077,234 +4066,44 @@
    "cost_r": 0.1111,
    "opened_at": "2026-12-15 10:29:30+00:00",
    "closed_at": "2026-12-15 10:30:00+00:00"
+  },
+  {
+   "symbol": "MNQ",
+   "side": "short",
+   "size": 7.0,
+   "entry": 26390.75,
+   "stop": 26431.5,
+   "target": 26358.0,
+   "exit": 26358.0,
+   "outcome": "win",
+   "r": 0.785,
+   "pnl": 448.0,
+   "cost_r": 0.0184,
+   "opened_at": "2026-12-15 11:08:00+00:00",
+   "closed_at": "2026-12-15 11:22:00+00:00"
+  },
+  {
+   "symbol": "MNQ",
+   "side": "long",
+   "size": 17.0,
+   "entry": 26375.0,
+   "stop": 26357.0,
+   "target": 26386.0,
+   "exit": 26386.0,
+   "outcome": "win",
+   "r": 0.569,
+   "pnl": 348.5,
+   "cost_r": 0.0417,
+   "opened_at": "2026-12-15 11:23:22+00:00",
+   "closed_at": "2026-12-15 11:25:00+00:00"
   }
  ],
  "refused": [],
  "last_bar": {},
- "polls": 28937,
+ "polls": 28952,
  "started": "2026-08-26T17:25:33.754971+00:00",
  "seen": [
   {
-   "when": "2026-12-04T14:47:19.935329+00:00",
-   "track": "topstep",
-   "symbol": "MNQ",
-   "all": 38,
-   "fresh": 0,
-   "long": 21,
-   "short": 17,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-04T14:47:19.935329+00:00",
-   "track": "topstep",
-   "symbol": "MES",
-   "all": 22,
-   "fresh": 0,
-   "long": 8,
-   "short": 14,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-04T14:48:24.354978+00:00",
-   "track": "main",
-   "symbol": "MNQ",
-   "all": 38,
-   "fresh": 0,
-   "long": 21,
-   "short": 17,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-04T14:48:24.354978+00:00",
-   "track": "main",
-   "symbol": "MES",
-   "all": 22,
-   "fresh": 0,
-   "long": 8,
-   "short": 14,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-04T14:48:24.354978+00:00",
-   "track": "wide",
-   "symbol": "MNQ",
-   "all": 35,
-   "fresh": 0,
-   "long": 18,
-   "short": 17,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-04T14:48:24.354978+00:00",
-   "track": "wide",
-   "symbol": "MES",
-   "all": 17,
-   "fresh": 0,
-   "long": 6,
-   "short": 11,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-04T14:48:24.354978+00:00",
-   "track": "topstep",
-   "symbol": "MNQ",
-   "all": 38,
-   "fresh": 0,
-   "long": 21,
-   "short": 17,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-04T14:48:24.354978+00:00",
-   "track": "topstep",
-   "symbol": "MES",
-   "all": 22,
-   "fresh": 0,
-   "long": 8,
-   "short": 14,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-04T14:49:27.282717+00:00",
-   "track": "main",
-   "symbol": "MNQ",
-   "all": 38,
-   "fresh": 0,
-   "long": 21,
-   "short": 17,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-04T14:49:27.282717+00:00",
-   "track": "main",
-   "symbol": "MES",
-   "all": 22,
-   "fresh": 0,
-   "long": 8,
-   "short": 14,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-04T14:49:27.282717+00:00",
-   "track": "wide",
-   "symbol": "MNQ",
-   "all": 35,
-   "fresh": 0,
-   "long": 18,
-   "short": 17,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-04T14:49:27.282717+00:00",
-   "track": "wide",
-   "symbol": "MES",
-   "all": 17,
-   "fresh": 0,
-   "long": 6,
-   "short": 11,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-04T14:49:27.282717+00:00",
-   "track": "topstep",
-   "symbol": "MNQ",
-   "all": 38,
-   "fresh": 0,
-   "long": 21,
-   "short": 17,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-04T14:49:27.282717+00:00",
-   "track": "topstep",
-   "symbol": "MES",
-   "all": 22,
-   "fresh": 0,
-   "long": 8,
-   "short": 14,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-04T14:50:30.514285+00:00",
-   "track": "main",
-   "symbol": "MNQ",
-   "all": 38,
-   "fresh": 0,
-   "long": 21,
-   "short": 17,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-04T14:50:30.514285+00:00",
-   "track": "main",
-   "symbol": "MES",
-   "all": 22,
-   "fresh": 0,
-   "long": 8,
-   "short": 14,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-04T14:50:30.514285+00:00",
-   "track": "wide",
-   "symbol": "MNQ",
-   "all": 35,
-   "fresh": 0,
-   "long": 18,
-   "short": 17,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-04T14:50:30.514285+00:00",
-   "track": "wide",
-   "symbol": "MES",
-   "all": 17,
-   "fresh": 0,
-   "long": 6,
-   "short": 11,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-04T14:50:30.514285+00:00",
-   "track": "topstep",
-   "symbol": "MNQ",
-   "all": 38,
-   "fresh": 0,
-   "long": 21,
-   "short": 17,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-04T14:50:30.514285+00:00",
-   "track": "topstep",
-   "symbol": "MES",
-   "all": 22,
-   "fresh": 0,
-   "long": 8,
-   "short": 14,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
    "when": "2026-12-04T14:51:33.500332+00:00",
    "track": "main",
    "symbol": "MNQ",
@@ -48075,6 +47874,226 @@
   },
   {
    "when": "2026-12-15T07:18:03.299068+00:00",
+   "track": "topstep",
+   "symbol": "MES",
+   "all": 17,
+   "fresh": 0,
+   "long": 6,
+   "short": 11,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:32:20.467591+00:00",
+   "track": "main",
+   "symbol": "MNQ",
+   "all": 21,
+   "fresh": 0,
+   "long": 7,
+   "short": 14,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:32:20.467591+00:00",
+   "track": "main",
+   "symbol": "MES",
+   "all": 17,
+   "fresh": 0,
+   "long": 6,
+   "short": 11,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:32:20.467591+00:00",
+   "track": "topstep",
+   "symbol": "MNQ",
+   "all": 21,
+   "fresh": 0,
+   "long": 7,
+   "short": 14,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:32:20.467591+00:00",
+   "track": "topstep",
+   "symbol": "MES",
+   "all": 17,
+   "fresh": 0,
+   "long": 6,
+   "short": 11,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:33:22.556783+00:00",
+   "track": "main",
+   "symbol": "MNQ",
+   "all": 22,
+   "fresh": 1,
+   "long": 8,
+   "short": 14,
+   "fresh_long": 1,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:33:22.556783+00:00",
+   "track": "main",
+   "symbol": "MES",
+   "all": 17,
+   "fresh": 0,
+   "long": 6,
+   "short": 11,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:33:22.556783+00:00",
+   "track": "topstep",
+   "symbol": "MNQ",
+   "all": 22,
+   "fresh": 1,
+   "long": 8,
+   "short": 14,
+   "fresh_long": 1,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:33:22.556783+00:00",
+   "track": "topstep",
+   "symbol": "MES",
+   "all": 17,
+   "fresh": 0,
+   "long": 6,
+   "short": 11,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:35:25.513641+00:00",
+   "track": "main",
+   "symbol": "MNQ",
+   "all": 22,
+   "fresh": 0,
+   "long": 8,
+   "short": 14,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:35:25.513641+00:00",
+   "track": "main",
+   "symbol": "MES",
+   "all": 17,
+   "fresh": 0,
+   "long": 6,
+   "short": 11,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:35:25.513641+00:00",
+   "track": "topstep",
+   "symbol": "MNQ",
+   "all": 22,
+   "fresh": 0,
+   "long": 8,
+   "short": 14,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:35:25.513641+00:00",
+   "track": "topstep",
+   "symbol": "MES",
+   "all": 17,
+   "fresh": 0,
+   "long": 6,
+   "short": 11,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:36:27.664990+00:00",
+   "track": "main",
+   "symbol": "MNQ",
+   "all": 22,
+   "fresh": 0,
+   "long": 8,
+   "short": 14,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:36:27.664990+00:00",
+   "track": "main",
+   "symbol": "MES",
+   "all": 17,
+   "fresh": 0,
+   "long": 6,
+   "short": 11,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:36:27.664990+00:00",
+   "track": "topstep",
+   "symbol": "MNQ",
+   "all": 22,
+   "fresh": 0,
+   "long": 8,
+   "short": 14,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:36:27.664990+00:00",
+   "track": "topstep",
+   "symbol": "MES",
+   "all": 17,
+   "fresh": 0,
+   "long": 6,
+   "short": 11,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:37:29.618549+00:00",
+   "track": "main",
+   "symbol": "MNQ",
+   "all": 22,
+   "fresh": 0,
+   "long": 8,
+   "short": 14,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:37:29.618549+00:00",
+   "track": "main",
+   "symbol": "MES",
+   "all": 17,
+   "fresh": 0,
+   "long": 6,
+   "short": 11,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:37:29.618549+00:00",
+   "track": "topstep",
+   "symbol": "MNQ",
+   "all": 22,
+   "fresh": 0,
+   "long": 8,
+   "short": 14,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-15T07:37:29.618549+00:00",
    "track": "topstep",
    "symbol": "MES",
    "all": 17,
@@ -51317,21 +51336,10 @@
   "last_setup": "MNQ|short|2026-12-15 11:07:00+00:00|26390.66|26431.50"
  },
  "_name": "main",
- "last_setup": "MNQ|short|2026-12-15 11:07:00+00:00|26390.66|26431.50",
+ "last_setup": "MNQ|long|2026-12-15 11:23:00+00:00|26375.10|26357.00",
  "topstep": {
-  "equity": 50111.75,
-  "position": {
-   "symbol": "MNQ",
-   "side": "short",
-   "size": 2.0,
-   "entry": 26390.75,
-   "stop": 26431.5,
-   "target": 26358.0,
-   "rr": 0.8,
-   "tags": "follow_through|deep_pd",
-   "reason": "swept high@26469.8 -> bear BOS, eff 0.18, target asia_low+capped | 1m gap inversion",
-   "opened_at": "2026-12-15 11:08:00+00:00"
-  },
+  "equity": 50342.25,
+  "position": null,
   "trades": [
    {
     "symbol": "MES",
@@ -55156,6 +55164,38 @@
     "opened_at": "2026-12-15 10:29:30+00:00",
     "closed_at": "2026-12-15 10:30:00+00:00",
     "attempt": 5
+   },
+   {
+    "symbol": "MNQ",
+    "side": "short",
+    "size": 2.0,
+    "entry": 26390.75,
+    "stop": 26431.5,
+    "target": 26358.0,
+    "exit": 26358.0,
+    "outcome": "win",
+    "r": 0.785,
+    "pnl": 128.0,
+    "cost_r": 0.0184,
+    "opened_at": "2026-12-15 11:08:00+00:00",
+    "closed_at": "2026-12-15 11:22:00+00:00",
+    "attempt": 5
+   },
+   {
+    "symbol": "MNQ",
+    "side": "long",
+    "size": 5.0,
+    "entry": 26375.0,
+    "stop": 26357.0,
+    "target": 26386.0,
+    "exit": 26386.0,
+    "outcome": "win",
+    "r": 0.569,
+    "pnl": 102.5,
+    "cost_r": 0.0417,
+    "opened_at": "2026-12-15 11:23:22+00:00",
+    "closed_at": "2026-12-15 11:25:00+00:00",
+    "attempt": 5
    }
   ],
   "refused": [
@@ -55178,7 +55218,7 @@
    "days_traded": 13,
    "traded_today": true,
    "dll_hit": false,
-   "trades_in_attempt": 58,
+   "trades_in_attempt": 60,
    "history": [
     {
      "attempt": 1,
@@ -55225,6 +55265,6 @@
    "settled": "2026-12-12"
   },
   "_name": "topstep",
-  "last_setup": "MNQ|short|2026-12-15 11:07:00+00:00|26390.66|26431.50"
+  "last_setup": "MNQ|long|2026-12-15 11:23:00+00:00|26375.10|26357.00"
  }
 }
