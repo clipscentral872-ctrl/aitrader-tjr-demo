@@ -6783,3 +6783,17 @@
 [2026-12-12 07:50 NY] MES refused: feed 832 min behind
 [2026-12-15 06:29 NY] OPEN [wide] MNQ short 30 @ 26,367.25  stop 26,381.00  target 26,337.00  rr 2.20  risk $825  [follow_through|real_gap]
 [2026-12-15 06:35 NY] CLOSE wide MNQ loss at 26,381.00  -1.05R  $-870  equity $116,438
+[2026-12-15 06:37 NY] OPEN [main] MNQ short 25 @ 26,378.25  stop 26,390.50  target 26,368.50  rr 0.80  risk $612  [follow_through|real_gap]
+[2026-12-15 06:37 NY] OPEN [topstep] MNQ short 8 @ 26,378.25  stop 26,390.50  target 26,368.50  rr 0.80  risk $196  [follow_through|real_gap]
+[2026-12-15 06:38 NY] CLOSE main MNQ win at 26,368.50  +0.73R  $+450  equity $85,624
+[2026-12-15 06:38 NY] CLOSE topstep MNQ win at 26,368.50  +0.73R  $+144  equity $50,189
+[2026-12-15 06:38 NY] OPEN [main] MNQ short 46 @ 26,378.25  stop 26,385.00  target 26,372.75  rr 0.80  risk $621  [follow_through|real_gap]
+[2026-12-15 06:38 NY] OPEN [topstep] MNQ short 14 @ 26,378.25  stop 26,385.00  target 26,372.75  rr 0.80  risk $189  [follow_through|real_gap]
+[2026-12-15 06:39 NY] CLOSE main MNQ win at 26,372.75  +0.70R  $+437  equity $86,061
+[2026-12-15 06:39 NY] CLOSE topstep MNQ win at 26,372.75  +0.70R  $+133  equity $50,322
+[2026-12-15 06:39 NY] OPEN [main] MNQ short 46 @ 26,378.25  stop 26,385.00  target 26,372.75  rr 0.80  risk $621  [follow_through|real_gap]
+[2026-12-15 06:39 NY] OPEN [topstep] MNQ short 14 @ 26,378.25  stop 26,385.00  target 26,372.75  rr 0.80  risk $189  [follow_through|real_gap]
+[2026-12-15 06:40 NY] CLOSE main MNQ loss at 26,385.00  -1.11R  $-690  equity $85,371
+[2026-12-15 06:40 NY] CLOSE topstep MNQ loss at 26,385.00  -1.11R  $-210  equity $50,112
+[2026-12-15 06:40 NY] [main] MNQ same setup as the last trade, not re-entering
+[2026-12-15 06:40 NY] [topstep] MNQ same setup as the last trade, not re-entering
