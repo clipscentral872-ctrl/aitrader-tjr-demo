@@ -4205,7 +4205,7 @@
  ],
  "refused": [],
  "last_bar": {},
- "polls": 29838,
+ "polls": 29853,
  "started": "2026-08-26T17:25:33.754971+00:00",
  "seen": [
   {
@@ -55523,11 +55523,11 @@
    "reason": null,
    "attempt_started": "2026-11-05T14:58:31.974728+00:00",
    "mll": 48761.5,
-   "day": "2026-12-16",
-   "day_start": 50668.25,
+   "day": "2026-12-17",
+   "day_start": 50319.25,
    "best_day": 623.5,
-   "days_traded": 14,
-   "traded_today": true,
+   "days_traded": 15,
+   "traded_today": false,
    "dll_hit": false,
    "trades_in_attempt": 67,
    "history": [
@@ -55573,7 +55573,7 @@
     }
    ],
    "first_started": "2026-09-14T10:35:52.604161+00:00",
-   "settled": "2026-12-15"
+   "settled": "2026-12-16"
   },
   "_name": "topstep",
   "last_setup": "MNQ|short|2026-12-16 20:08:00+00:00|26574.35|26602.00"
