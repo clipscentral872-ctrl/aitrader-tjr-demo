@@ -4175,76 +4175,10 @@
  ],
  "refused": [],
  "last_bar": {},
- "polls": 29504,
+ "polls": 29519,
  "started": "2026-08-26T17:25:33.754971+00:00",
  "seen": [
   {
-   "when": "2026-12-08T16:21:57.140422+00:00",
-   "track": "wide",
-   "symbol": "MNQ",
-   "all": 16,
-   "fresh": 0,
-   "long": 8,
-   "short": 8,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-08T16:21:57.140422+00:00",
-   "track": "wide",
-   "symbol": "MES",
-   "all": 15,
-   "fresh": 0,
-   "long": 10,
-   "short": 5,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-08T16:21:57.140422+00:00",
-   "track": "topstep",
-   "symbol": "MNQ",
-   "all": 23,
-   "fresh": 0,
-   "long": 12,
-   "short": 11,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-08T16:21:57.140422+00:00",
-   "track": "topstep",
-   "symbol": "MES",
-   "all": 20,
-   "fresh": 0,
-   "long": 10,
-   "short": 10,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-08T16:23:00.129825+00:00",
-   "track": "main",
-   "symbol": "MNQ",
-   "all": 23,
-   "fresh": 0,
-   "long": 12,
-   "short": 11,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
-   "when": "2026-12-08T16:23:00.129825+00:00",
-   "track": "main",
-   "symbol": "MES",
-   "all": 20,
-   "fresh": 0,
-   "long": 10,
-   "short": 10,
-   "fresh_long": 0,
-   "fresh_short": 0
-  },
-  {
    "when": "2026-12-08T16:23:00.129825+00:00",
    "track": "wide",
    "symbol": "MNQ",
@@ -48175,6 +48109,72 @@
    "fresh": 0,
    "long": 6,
    "short": 11,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-16T04:00:07.620018+00:00",
+   "track": "main",
+   "symbol": "MNQ",
+   "all": 20,
+   "fresh": 0,
+   "long": 7,
+   "short": 13,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-16T04:00:07.620018+00:00",
+   "track": "main",
+   "symbol": "MES",
+   "all": 19,
+   "fresh": 0,
+   "long": 3,
+   "short": 16,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-16T04:00:07.620018+00:00",
+   "track": "wide",
+   "symbol": "MNQ",
+   "all": 16,
+   "fresh": 0,
+   "long": 5,
+   "short": 11,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-16T04:00:07.620018+00:00",
+   "track": "wide",
+   "symbol": "MES",
+   "all": 15,
+   "fresh": 0,
+   "long": 3,
+   "short": 12,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-16T04:00:07.620018+00:00",
+   "track": "topstep",
+   "symbol": "MNQ",
+   "all": 20,
+   "fresh": 0,
+   "long": 7,
+   "short": 13,
+   "fresh_long": 0,
+   "fresh_short": 0
+  },
+  {
+   "when": "2026-12-16T04:00:07.620018+00:00",
+   "track": "topstep",
+   "symbol": "MES",
+   "all": 19,
+   "fresh": 0,
+   "long": 3,
+   "short": 16,
    "fresh_long": 0,
    "fresh_short": 0
   }
