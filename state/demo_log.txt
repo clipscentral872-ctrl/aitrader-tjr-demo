@@ -6873,3 +6873,10 @@
 [2026-12-21 14:07 NY] CLOSE main MES win at 7,410.00  +0.65R  $+396  equity $87,256
 [2026-12-21 14:07 NY] CLOSE topstep MES win at 7,410.00  +0.65R  $+126  equity $50,694
 [2026-12-21 14:16 NY] CLOSE wide MES loss at 7,405.00  -1.16R  $-928  equity $112,707
+[2026-12-21 14:25 NY] OPEN [main] MES short 46 @ 7,406.00  stop 7,408.75  target 7,404.00  rr 0.80  risk $621  [m15_trend|complex_pullback|follow_through]
+[2026-12-21 14:25 NY] OPEN [wide] MES short 60 @ 7,406.00  stop 7,408.75  target 7,400.00  rr 2.20  risk $810  [m15_trend|complex_pullback|follow_through]
+[2026-12-21 14:25 NY] OPEN [topstep] MES short 14 @ 7,406.00  stop 7,408.75  target 7,404.00  rr 0.80  risk $189  [m15_trend|complex_pullback|follow_through]
+[2026-12-21 14:26 NY] CLOSE main MES win at 7,404.00  +0.56R  $+357  equity $87,613
+[2026-12-21 14:26 NY] CLOSE topstep MES win at 7,404.00  +0.56R  $+109  equity $50,802
+[2026-12-21 14:26 NY] [main] MES same setup as the last trade, not re-entering
+[2026-12-21 14:26 NY] [topstep] MES same setup as the last trade, not re-entering
