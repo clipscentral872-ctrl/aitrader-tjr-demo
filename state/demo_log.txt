@@ -6907,3 +6907,4 @@
 [2026-12-22 15:32 NY] CLOSE topstep MES win at 7,374.75  +0.44R  $+88  equity $50,886
 [2026-12-22 15:32 NY] [main] MES same setup as the last trade, not re-entering
 [2026-12-22 15:32 NY] [topstep] MES same setup as the last trade, not re-entering
+[2026-12-22 15:35 NY] CLOSE wide MES loss at 7,372.50  -1.07R  $-834  equity $111,677
