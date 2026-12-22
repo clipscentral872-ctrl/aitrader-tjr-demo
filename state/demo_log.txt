@@ -6900,3 +6900,10 @@
 [2026-12-22 14:47 NY] [main] MNQ same setup as the last trade, not re-entering
 [2026-12-22 14:47 NY] [wide] MNQ same setup as the last trade, not re-entering
 [2026-12-22 14:47 NY] [topstep] MNQ same setup as the last trade, not re-entering
+[2026-12-22 15:30 NY] OPEN [wide] MES long 24 @ 7,379.00  stop 7,372.50  target 7,393.00  rr 2.12  risk $785  [htf_trend|engulf|follow_through|real_gap|deep_pd]
+[2026-12-22 15:31 NY] OPEN [main] MES long 101 @ 7,373.75  stop 7,372.50  target 7,374.75  rr 0.80  risk $631  [htf_trend|engulf|follow_through|real_gap|deep_pd]
+[2026-12-22 15:31 NY] OPEN [topstep] MES long 32 @ 7,373.75  stop 7,372.50  target 7,374.75  rr 0.80  risk $200  [htf_trend|engulf|follow_through|real_gap|deep_pd]
+[2026-12-22 15:32 NY] CLOSE main MES win at 7,374.75  +0.44R  $+278  equity $87,876
+[2026-12-22 15:32 NY] CLOSE topstep MES win at 7,374.75  +0.44R  $+88  equity $50,886
+[2026-12-22 15:32 NY] [main] MES same setup as the last trade, not re-entering
+[2026-12-22 15:32 NY] [topstep] MES same setup as the last trade, not re-entering
