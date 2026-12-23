@@ -6908,3 +6908,12 @@
 [2026-12-22 15:32 NY] [main] MES same setup as the last trade, not re-entering
 [2026-12-22 15:32 NY] [topstep] MES same setup as the last trade, not re-entering
 [2026-12-22 15:35 NY] CLOSE wide MES loss at 7,372.50  -1.07R  $-834  equity $111,677
+[2026-12-23 10:40 NY] OPEN [main] MES short 56 @ 7,385.25  stop 7,387.50  target 7,383.50  rr 0.80  risk $630  [htf_trend|follow_through|real_gap|deep_pd|smt]
+[2026-12-23 10:40 NY] OPEN [wide] MES short 72 @ 7,385.25  stop 7,387.50  target 7,380.25  rr 2.20  risk $810  [htf_trend|follow_through|real_gap|deep_pd|smt]
+[2026-12-23 10:40 NY] OPEN [topstep] MES short 17 @ 7,385.25  stop 7,387.50  target 7,383.50  rr 0.80  risk $191  [htf_trend|follow_through|real_gap|deep_pd|smt]
+[2026-12-23 10:41 NY] CLOSE main MES win at 7,383.50  +0.58R  $+364  equity $88,240
+[2026-12-23 10:41 NY] CLOSE wide MES win at 7,380.25  +2.02R  $+1,638  equity $113,315
+[2026-12-23 10:41 NY] CLOSE topstep MES win at 7,383.50  +0.58R  $+110  equity $50,997
+[2026-12-23 10:41 NY] [main] MES same setup as the last trade, not re-entering
+[2026-12-23 10:41 NY] [wide] MES same setup as the last trade, not re-entering
+[2026-12-23 10:41 NY] [topstep] MES same setup as the last trade, not re-entering
