@@ -7013,3 +7013,9 @@
 [2026-12-24 10:39 NY] MES refused: feed 581 min behind
 [2026-12-24 10:39 NY] MNQ refused: feed 581 min behind
 [2026-12-24 10:39 NY] MES refused: feed 581 min behind
+[2026-12-24 12:55 NY] OPEN [main] MNQ short 50 @ 28,328.25  stop 28,334.50  target 28,323.25  rr 0.80  risk $625  [complex_pullback|full_efficiency|engulf|follow_through|real_gap|deep_pd]
+[2026-12-24 12:55 NY] OPEN [wide] MNQ short 65 @ 28,328.25  stop 28,334.50  target 28,341.50  rr 2.11  risk $812  [complex_pullback|full_efficiency|engulf|follow_through|real_gap|deep_pd]
+[2026-12-24 12:55 NY] OPEN [topstep] MNQ short 16 @ 28,328.25  stop 28,334.50  target 28,323.25  rr 0.80  risk $200  [complex_pullback|full_efficiency|engulf|follow_through|real_gap|deep_pd]
+[2026-12-24 12:56 NY] CLOSE main MNQ win at 28,323.25  +0.68R  $+425  equity $88,029
+[2026-12-24 12:56 NY] CLOSE wide MNQ win at 28,341.50  -2.24R  $-1,820  equity $110,658
+[2026-12-24 12:56 NY] CLOSE topstep MNQ win at 28,323.25  +0.68R  $+136  equity $50,932
