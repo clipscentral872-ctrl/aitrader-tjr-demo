@@ -7019,3 +7019,39 @@
 [2026-12-24 12:56 NY] CLOSE main MNQ win at 28,323.25  +0.68R  $+425  equity $88,029
 [2026-12-24 12:56 NY] CLOSE wide MNQ win at 28,341.50  -2.24R  $-1,820  equity $110,658
 [2026-12-24 12:56 NY] CLOSE topstep MNQ win at 28,323.25  +0.68R  $+136  equity $50,932
+[2026-12-24 14:25 NY] MNQ refused: feed 25 min behind
+[2026-12-24 14:25 NY] MES refused: feed 25 min behind
+[2026-12-24 14:25 NY] MNQ refused: feed 25 min behind
+[2026-12-24 14:25 NY] MES refused: feed 25 min behind
+[2026-12-24 14:25 NY] MNQ refused: feed 25 min behind
+[2026-12-24 14:25 NY] MES refused: feed 25 min behind
+[2026-12-24 14:26 NY] MNQ refused: feed 26 min behind
+[2026-12-24 14:26 NY] MES refused: feed 26 min behind
+[2026-12-24 14:26 NY] MNQ refused: feed 26 min behind
+[2026-12-24 14:26 NY] MES refused: feed 26 min behind
+[2026-12-24 14:26 NY] MNQ refused: feed 26 min behind
+[2026-12-24 14:26 NY] MES refused: feed 26 min behind
+[2026-12-24 14:27 NY] MNQ refused: feed 27 min behind
+[2026-12-24 14:27 NY] MES refused: feed 27 min behind
+[2026-12-24 14:27 NY] MNQ refused: feed 27 min behind
+[2026-12-24 14:27 NY] MES refused: feed 27 min behind
+[2026-12-24 14:27 NY] MNQ refused: feed 27 min behind
+[2026-12-24 14:27 NY] MES refused: feed 27 min behind
+[2026-12-24 14:28 NY] MNQ refused: feed 28 min behind
+[2026-12-24 14:28 NY] MES refused: feed 28 min behind
+[2026-12-24 14:28 NY] MNQ refused: feed 28 min behind
+[2026-12-24 14:28 NY] MES refused: feed 28 min behind
+[2026-12-24 14:28 NY] MNQ refused: feed 28 min behind
+[2026-12-24 14:28 NY] MES refused: feed 28 min behind
+[2026-12-24 14:29 NY] MNQ refused: feed 29 min behind
+[2026-12-24 14:29 NY] MES refused: feed 29 min behind
+[2026-12-24 14:29 NY] MNQ refused: feed 29 min behind
+[2026-12-24 14:29 NY] MES refused: feed 29 min behind
+[2026-12-24 14:29 NY] MNQ refused: feed 29 min behind
+[2026-12-24 14:29 NY] MES refused: feed 29 min behind
+[2026-12-24 14:30 NY] MNQ refused: feed 30 min behind
+[2026-12-24 14:30 NY] MES refused: feed 30 min behind
+[2026-12-24 14:30 NY] MNQ refused: feed 30 min behind
+[2026-12-24 14:30 NY] MES refused: feed 30 min behind
+[2026-12-24 14:30 NY] MNQ refused: feed 30 min behind
+[2026-12-24 14:30 NY] MES refused: feed 30 min behind
