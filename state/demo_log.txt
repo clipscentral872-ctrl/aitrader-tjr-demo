@@ -9623,3 +9623,13 @@
 [2026-12-25 15:59 NY] MES refused: feed 1559 min behind
 [2026-12-25 15:59 NY] MNQ refused: feed 1559 min behind
 [2026-12-25 15:59 NY] MES refused: feed 1559 min behind
+[2026-12-28 14:50 NY] OPEN [main] MES long 85 @ 7,477.00  stop 7,475.50  target 7,478.25  rr 0.80  risk $638  [m15_trend|engulf|follow_through|real_gap]
+[2026-12-28 14:50 NY] OPEN [wide] MES long 107 @ 7,477.00  stop 7,475.50  target 7,480.25  rr 2.20  risk $802  [m15_trend|engulf|follow_through|real_gap]
+[2026-12-28 14:50 NY] OPEN [topstep] MES long 26 @ 7,477.00  stop 7,475.50  target 7,478.25  rr 0.80  risk $195  [m15_trend|engulf|follow_through|real_gap]
+[2026-12-28 14:51 NY] CLOSE main MES win at 7,478.25  +0.53R  $+340  equity $88,369
+[2026-12-28 14:51 NY] CLOSE topstep MES win at 7,478.25  +0.53R  $+104  equity $51,036
+[2026-12-28 14:51 NY] OPEN [main] MES long 85 @ 7,477.00  stop 7,475.50  target 7,478.25  rr 0.80  risk $638  [m15_trend|engulf|follow_through|real_gap]
+[2026-12-28 14:51 NY] OPEN [topstep] MES long 26 @ 7,477.00  stop 7,475.50  target 7,478.25  rr 0.80  risk $195  [m15_trend|engulf|follow_through|real_gap]
+[2026-12-28 14:53 NY] CLOSE main MES win at 7,478.25  +0.53R  $+340  equity $88,709
+[2026-12-28 14:53 NY] CLOSE topstep MES win at 7,478.25  +0.53R  $+104  equity $51,140
+[2026-12-28 15:04 NY] CLOSE wide MES loss at 7,475.50  -1.30R  $-1,043  equity $109,614
