@@ -9639,3 +9639,4 @@
 [2026-12-29 13:20 NY] CLOSE topstep MNQ win at 28,092.00  +0.71R  $+138  equity $51,277
 [2026-12-29 13:20 NY] [main] MNQ same setup as the last trade, not re-entering
 [2026-12-29 13:20 NY] [topstep] MNQ same setup as the last trade, not re-entering
+[2026-12-29 14:20 NY] OPEN [wide] MNQ short 23 @ 28,068.00  stop 28,084.75  target 28,031.50  rr 2.20  risk $766  [h1_trend|m15_trend|real_gap]
