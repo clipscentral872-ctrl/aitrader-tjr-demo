@@ -9648,3 +9648,4 @@
 [2026-12-29 16:37 NY] CLOSE topstep MNQ win at 28,019.00  +0.70R  $+137  equity $51,414
 [2026-12-29 16:37 NY] [main] MNQ same setup as the last trade, not re-entering
 [2026-12-29 16:37 NY] [topstep] MNQ same setup as the last trade, not re-entering
+[2026-12-29 16:41 NY] CLOSE wide MES win at 7,457.50  +1.89R  $+1,518  equity $112,777
