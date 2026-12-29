@@ -9649,3 +9649,9 @@
 [2026-12-29 16:37 NY] [main] MNQ same setup as the last trade, not re-entering
 [2026-12-29 16:37 NY] [topstep] MNQ same setup as the last trade, not re-entering
 [2026-12-29 16:41 NY] CLOSE wide MES win at 7,457.50  +1.89R  $+1,518  equity $112,777
+[2026-12-29 16:57 NY] OPEN [main] MES long 46 @ 7,455.75  stop 7,453.00  target 7,458.00  rr 0.80  risk $638  [pool3+|full_efficiency|follow_through|real_gap|deep_pd|smt]
+[2026-12-29 16:57 NY] OPEN [wide] MES long 59 @ 7,455.75  stop 7,453.00  target 7,461.50  rr 2.11  risk $819  [pool3+|full_efficiency|follow_through|real_gap|deep_pd|smt]
+[2026-12-29 16:57 NY] OPEN [topstep] MES long 14 @ 7,455.75  stop 7,453.00  target 7,458.00  rr 0.80  risk $194  [pool3+|full_efficiency|follow_through|real_gap|deep_pd|smt]
+[2026-12-29 16:59 NY] CLOSE main MES loss at 7,453.00  -1.16R  $-736  equity $88,874
+[2026-12-29 16:59 NY] CLOSE wide MES loss at 7,453.00  -1.16R  $-944  equity $111,833
+[2026-12-29 16:59 NY] CLOSE topstep MES loss at 7,453.00  -1.16R  $-224  equity $51,190
