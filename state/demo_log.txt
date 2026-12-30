@@ -9700,3 +9700,6 @@
 [2026-12-30 11:24 NY] MNQ setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
 [2026-12-30 11:24 NY] MNQ setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
 [2026-12-30 11:24 NY] MNQ setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
+[2026-12-30 11:39 NY] MNQ setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
+[2026-12-30 11:39 NY] MNQ setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
+[2026-12-30 11:39 NY] MNQ setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
