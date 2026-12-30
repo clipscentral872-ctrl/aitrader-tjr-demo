@@ -9655,3 +9655,24 @@
 [2026-12-29 16:59 NY] CLOSE main MES loss at 7,453.00  -1.16R  $-736  equity $88,874
 [2026-12-29 16:59 NY] CLOSE wide MES loss at 7,453.00  -1.16R  $-944  equity $111,833
 [2026-12-29 16:59 NY] CLOSE topstep MES loss at 7,453.00  -1.16R  $-224  equity $51,190
+[2026-12-30 10:43 NY] OPEN [wide] MNQ short 36 @ 28,118.25  stop 28,129.50  target 28,093.50  rr 2.20  risk $810  [engulf|follow_through|deep_pd|smt]
+[2026-12-30 10:44 NY] CLOSE wide MNQ win at 28,093.50  +2.13R  $+1,728  equity $113,561
+[2026-12-30 10:44 NY] OPEN [main] MES short 129 @ 7,458.50  stop 7,459.50  target 7,457.75  rr 0.80  risk $645  [complex_pullback|engulf|follow_through|deep_pd|smt]
+[2026-12-30 10:44 NY] OPEN [wide] MES short 164 @ 7,458.50  stop 7,459.50  target 7,456.25  rr 2.20  risk $820  [complex_pullback|engulf|follow_through|deep_pd|smt]
+[2026-12-30 10:44 NY] OPEN [topstep] MES short 40 @ 7,458.50  stop 7,459.50  target 7,457.75  rr 0.80  risk $200  [complex_pullback|engulf|follow_through|deep_pd|smt]
+[2026-12-30 10:45 NY] CLOSE main MES win at 7,457.75  +0.30R  $+194  equity $89,068
+[2026-12-30 10:45 NY] CLOSE wide MES win at 7,456.25  +1.80R  $+1,476  equity $115,037
+[2026-12-30 10:45 NY] CLOSE topstep MES win at 7,457.75  +0.30R  $+60  equity $51,250
+[2026-12-30 10:45 NY] [main] MES same setup as the last trade, not re-entering
+[2026-12-30 10:45 NY] [wide] MES same setup as the last trade, not re-entering
+[2026-12-30 10:45 NY] [topstep] MES same setup as the last trade, not re-entering
+[2026-12-30 10:46 NY] OPEN [main] MNQ short 8 @ 28,083.50  stop 28,120.50  target 28,054.00  rr 0.80  risk $592  [engulf|follow_through|deep_pd|smt]
+[2026-12-30 10:46 NY] OPEN [topstep] MNQ short 2 @ 28,083.50  stop 28,120.50  target 28,054.00  rr 0.80  risk $148  [engulf|follow_through|deep_pd|smt]
+[2026-12-30 10:47 NY] CLOSE main MNQ win at 28,054.00  +0.78R  $+460  equity $89,528
+[2026-12-30 10:47 NY] CLOSE topstep MNQ win at 28,054.00  +0.78R  $+115  equity $51,365
+[2026-12-30 10:51 NY] MES setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
+[2026-12-30 10:51 NY] MES setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
+[2026-12-30 10:51 NY] MES setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
+[2026-12-30 10:56 NY] MES setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
+[2026-12-30 10:56 NY] MES setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
+[2026-12-30 10:56 NY] MES setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
