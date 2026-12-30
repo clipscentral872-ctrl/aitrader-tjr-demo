@@ -9703,3 +9703,15 @@
 [2026-12-30 11:39 NY] MNQ setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
 [2026-12-30 11:39 NY] MNQ setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
 [2026-12-30 11:39 NY] MNQ setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
+[2026-12-30 11:47 NY] MES setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
+[2026-12-30 11:47 NY] MES setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
+[2026-12-30 11:47 NY] MES setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
+[2026-12-30 11:51 NY] OPEN [main] MNQ short 61 @ 27,970.75  stop 27,976.00  target 27,966.50  rr 0.80  risk $645  [engulf|follow_through|real_gap|deep_pd|smt]
+[2026-12-30 11:51 NY] OPEN [topstep] MNQ short 18 @ 27,970.75  stop 27,976.00  target 27,966.50  rr 0.80  risk $190  [engulf|follow_through|real_gap|deep_pd|smt]
+[2026-12-30 11:52 NY] CLOSE main MNQ win at 27,966.50  +0.67R  $+427  equity $89,955
+[2026-12-30 11:52 NY] CLOSE topstep MNQ win at 27,966.50  +0.67R  $+126  equity $51,491
+[2026-12-30 11:52 NY] [main] MNQ same setup as the last trade, not re-entering
+[2026-12-30 11:52 NY] [topstep] MNQ same setup as the last trade, not re-entering
+[2026-12-30 11:53 NY] MES setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
+[2026-12-30 11:53 NY] MES setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
+[2026-12-30 11:53 NY] MES setup error: ValueError: require_index_align is on but no correlated index was supplied. Pass s
